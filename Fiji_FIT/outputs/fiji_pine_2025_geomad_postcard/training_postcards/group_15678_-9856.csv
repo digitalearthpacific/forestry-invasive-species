@@ -1,0 +1,3 @@
+annual_blue,annual_green,annual_red,annual_rededge1,annual_rededge2,annual_rededge3,annual_nir08,annual_swir16,annual_swir22,annual_emad,annual_smad,annual_bcmad,annual_count,annual_ndvi,annual_ndmi,annual_ndre,annual_evi,RF_Pine,spatial_group,source_index
+0.0368,0.0559,0.0325,0.101,0.3471,0.4286,0.4608,0.1782,0.0802,1197.83,0.0013763309,0.0647578,40.0,0.86823255,0.44225278,0.6404402,0.7760177,2,15678_-9856,9345
+0.0338,0.0494,0.0304,0.1042,0.3545,0.4412,0.4777,0.182,0.0834,1243.1171,0.0019744933,0.07120189,40.0,0.88033676,0.4482334,0.64186174,0.7950016,2,15678_-9856,9346

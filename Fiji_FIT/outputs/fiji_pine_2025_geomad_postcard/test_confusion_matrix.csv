@@ -1,0 +1,12 @@
+,Acacia Mangium,African Tulip,Cordia Salmwood,Merremia Peltata,Cropland,Grassland,Mangrove,Forest,Settlements,Waterbody,Pine
+Acacia Mangium,2,9,0,0,1,0,0,48,0,0,1
+African Tulip,3,533,0,31,12,5,0,245,3,0,2
+Cordia Salmwood,0,2,0,2,1,5,0,13,0,0,0
+Merremia Peltata,2,32,0,56,2,3,3,55,1,1,2
+Cropland,0,19,0,4,37,8,0,8,1,0,0
+Grassland,0,38,0,41,28,61,0,85,2,0,2
+Mangrove,0,2,0,0,0,0,3,5,0,0,3
+Forest,42,173,0,27,17,17,0,622,0,1,6
+Settlements,0,9,0,0,3,5,0,6,16,0,0
+Waterbody,0,1,0,0,0,0,0,7,0,6,1
+Pine,5,9,0,0,8,6,0,46,0,0,9

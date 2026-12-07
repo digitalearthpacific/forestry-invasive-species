@@ -1,0 +1,4 @@
+metric,score
+overall_accuracy,0.7182814302191465
+macro_f1,0.7032398189122009
+weighted_f1,0.7163219835487069
