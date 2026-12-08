@@ -18,7 +18,6 @@
 
 # Results / outputs
 Results/
-Training_Data/
 combined_mask.tif
 predicted*.tif
 predicted_dataset.nc
